@@ -3,12 +3,17 @@ import { join } from "path";
 
 import { Command } from "commander";
 import pc from "picocolors";
+import { fileURLToPath } from "url";
+import { dirname } from "path";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
 
 export const MAIN_NAME = "gumroad-mcp";
 
 let currentVersion = "0.0.0";
 try {
-  const packageJsonPath = join(process.cwd(), "package.json");
+  const packageJsonPath = join(__dirname, "../../package.json");
   const packageJson = JSON.parse(fs.readFileSync(packageJsonPath, "utf8"));
   currentVersion = packageJson.version || currentVersion;
 } catch (error) {

@@ -1,11 +1,11 @@
 {
-  "name": "gumroad-mcp",
+  "name": "@iflow-mcp/rmarescu-gumroad-mcp",
   "version": "0.0.8",
   "description": "Gumroad MCP Server",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "gumroad-mcp": "dist/index.js"
+    "iflow-mcp-rmarescu-gumroad-mcp": "dist/index.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
